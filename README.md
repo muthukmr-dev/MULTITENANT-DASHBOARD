@@ -71,3 +71,12 @@ export default defineConfig([
   },
 ])
 ```
+
+<img width="852" height="383" alt="image" src="https://github.com/user-attachments/assets/8c57fbf4-f5dc-4e53-a15c-fc5e237e16a2" />
+
+<img width="870" height="424" alt="image" src="https://github.com/user-attachments/assets/1b99eee0-fed4-41d0-bbb8-f04299a902c5" />
+<img width="959" height="486" alt="image" src="https://github.com/user-attachments/assets/eb626315-341e-4144-84dd-9121e863b9ce" />
+<img width="959" height="477" alt="image" src="https://github.com/user-attachments/assets/1c0159c3-08f8-47c0-8059-1b77a53b0ee8" />
+
+
+
